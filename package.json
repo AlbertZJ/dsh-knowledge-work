@@ -9,7 +9,11 @@
     "skills",
     "knowledge-work"
   ],
-  "license": "MIT",
+  "license": "(MIT AND Apache-2.0)",
+  "author": {
+    "name": "AlbertZJ",
+    "url": "https://github.com/AlbertZJ"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AlbertZJ/dsh-knowledge-work.git"
@@ -19,6 +23,10 @@
     "url": "https://github.com/AlbertZJ/dsh-knowledge-work/issues"
   },
   "packageManager": "pnpm@11.28.5",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
   "type": "module",
   "main": "lib/index.js",
   "icon": "./icon.svg",

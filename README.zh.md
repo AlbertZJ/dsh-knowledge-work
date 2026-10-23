@@ -142,4 +142,4 @@ pnpm run verify   # 校验技能数、locale 配对、patch 行与 exports
 
 插件代码为 MIT（[LICENSE](LICENSE)）。`assets/` 下的技能资产保留上游许可证：官方技能为
 Apache-2.0（[kwp-LICENSE.txt](kwp-LICENSE.txt)），合作伙伴技能沿用各自的许可证。
-详见 [ATTRIBUTION.md](ATTRIBUTION.md)。
+详见 [ATTRIBUTION.md](ATTRIBUTION.md)。包的 SPDX 许可证表达式为 `(MIT AND Apache-2.0)`。

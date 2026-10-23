@@ -145,4 +145,5 @@ and commit `lib/` together with any `src/` change.
 Plugin code is MIT ([LICENSE](LICENSE)). The skill assets under `assets/` keep
 their upstream licenses: Apache-2.0 for first-party skills
 ([kwp-LICENSE.txt](kwp-LICENSE.txt)) and the partner license for partner-built
-skills. See [ATTRIBUTION.md](ATTRIBUTION.md).
+skills. See [ATTRIBUTION.md](ATTRIBUTION.md). The package's SPDX license
+expression is `(MIT AND Apache-2.0)`.
