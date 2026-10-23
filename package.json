@@ -1,0 +1,75 @@
+{
+  "name": "dsh-knowledge-work",
+  "version": "0.1.0",
+  "description": "Knowledge-work role skills for DeepSeek Harness, ported from anthropics/knowledge-work-plugins (sales, finance, legal, data, engineering, and more).",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "skills",
+    "knowledge-work"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlbertZJ/dsh-knowledge-work.git"
+  },
+  "homepage": "https://github.com/AlbertZJ/dsh-knowledge-work#readme",
+  "bugs": {
+    "url": "https://github.com/AlbertZJ/dsh-knowledge-work/issues"
+  },
+  "packageManager": "pnpm@11.28.5",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./*": "./lib/*.js",
+    "./*/locale/en.json": "./locale/*/en.json",
+    "./*/locale/zh.json": "./locale/*/zh.json",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/*.js",
+    "assets",
+    "locale",
+    "cordis.patch.yml",
+    "icon.svg",
+    "kwp-LICENSE.txt",
+    "ATTRIBUTION.md",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.1-rc.2 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && tsdown && node scripts/clean-build.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.4.2"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.0",
+    "@deepseek-ai/dsh-skill": ">=0.2.1-rc.2 <0.3.0",
+    "@deepseek-ai/schemastery": "^3.18.0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "^4.0.0",
+    "@deepseek-ai/dsh-skill": ">=0.2.1-rc.2 <0.3.0",
+    "@deepseek-ai/schemastery": "^3.18.0",
+    "@types/node": "^22.20.1",
+    "tsdown": "^0.22.2",
+    "typescript": "^6.0.3"
+  }
+}

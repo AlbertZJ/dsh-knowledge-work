@@ -1,0 +1,55 @@
+- insert:
+    - id: dsh-knowledge-work
+      name: cordis:group
+      group: true
+      config:
+        # One row per upstream role plugin. Each row is its own Loader entry, so the
+        # Plugins page switches roles independently; enabling the bundle keeps all of
+        # them on until someone turns a role off. Rows name this package's role
+        # subpath, so Node resolution finds the installed code from the profile.
+        - id: dsh-knowledge-work-bio-research
+          name: dsh-knowledge-work/bio-research
+        - id: dsh-knowledge-work-cowork-plugin-management
+          name: dsh-knowledge-work/cowork-plugin-management
+        - id: dsh-knowledge-work-customer-support
+          name: dsh-knowledge-work/customer-support
+        - id: dsh-knowledge-work-data
+          name: dsh-knowledge-work/data
+        - id: dsh-knowledge-work-design
+          name: dsh-knowledge-work/design
+        - id: dsh-knowledge-work-engineering
+          name: dsh-knowledge-work/engineering
+        - id: dsh-knowledge-work-enterprise-search
+          name: dsh-knowledge-work/enterprise-search
+        - id: dsh-knowledge-work-finance
+          name: dsh-knowledge-work/finance
+        - id: dsh-knowledge-work-human-resources
+          name: dsh-knowledge-work/human-resources
+        - id: dsh-knowledge-work-legal
+          name: dsh-knowledge-work/legal
+        - id: dsh-knowledge-work-marketing
+          name: dsh-knowledge-work/marketing
+        - id: dsh-knowledge-work-operations
+          name: dsh-knowledge-work/operations
+        - id: dsh-knowledge-work-pdf-viewer
+          name: dsh-knowledge-work/pdf-viewer
+        - id: dsh-knowledge-work-product-management
+          name: dsh-knowledge-work/product-management
+        - id: dsh-knowledge-work-productivity
+          name: dsh-knowledge-work/productivity
+        - id: dsh-knowledge-work-sales
+          name: dsh-knowledge-work/sales
+        - id: dsh-knowledge-work-small-business
+          name: dsh-knowledge-work/small-business
+        # Partner-built plugins from upstream. Each needs its vendor's connector
+        # (Apollo, Common Room, Slack, Zoom); turn a row off to drop its skills.
+        - id: dsh-knowledge-work-apollo
+          name: dsh-knowledge-work/apollo
+        - id: dsh-knowledge-work-brand-voice
+          name: dsh-knowledge-work/brand-voice
+        - id: dsh-knowledge-work-common-room
+          name: dsh-knowledge-work/common-room
+        - id: dsh-knowledge-work-slack
+          name: dsh-knowledge-work/slack
+        - id: dsh-knowledge-work-zoom-plugin
+          name: dsh-knowledge-work/zoom-plugin
