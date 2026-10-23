@@ -132,6 +132,10 @@ pnpm run verify   # 校验技能数、locale 配对、patch 行与 exports
 
 `lib/` 必须随仓库提交：git 安装只取源码、不执行构建，因此改动 `src/` 后要重新构建并
 一并提交 `lib/`。
+<img width="1050" height="159" alt="image" src="https://github.com/user-attachments/assets/a95da37f-56bc-42e3-bada-a5d778d4c43f" />
+
+<img width="1126" height="964" alt="image" src="https://github.com/user-attachments/assets/e43b70ea-94ad-4818-97ed-b48f766db52f" />
+
 
 ## 许可证
 
