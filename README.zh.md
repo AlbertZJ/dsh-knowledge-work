@@ -135,6 +135,7 @@ pnpm run verify   # 校验技能数、locale 配对、patch 行与 exports
 <img width="1050" height="159" alt="image" src="https://github.com/user-attachments/assets/a95da37f-56bc-42e3-bada-a5d778d4c43f" />
 
 <img width="1126" height="964" alt="image" src="https://github.com/user-attachments/assets/e43b70ea-94ad-4818-97ed-b48f766db52f" />
+<img width="1087" height="702" alt="image" src="https://github.com/user-attachments/assets/1c8dea0e-c1ce-4258-8286-b0aa8aa8b623" />
 
 
 ## 许可证
