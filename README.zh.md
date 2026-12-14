@@ -17,7 +17,7 @@ description: "为 DeepSeek Harness 提供知识工作角色技能：22 个可独
 
 ## 环境要求
 
-- DeepSeek Harness `>= 0.2.1-rc.2 < 0.3.0`（已声明 `engines.dsh`）。
+- DeepSeek Harness `>= 0.3.0-rc.2 < 0.4.0-0`（已声明 `engines.dsh`）。
 - 启用技能发现与加载的 preset（默认 preset 均满足）。
 
 ## 安装
