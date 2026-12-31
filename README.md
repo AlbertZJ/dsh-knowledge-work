@@ -18,7 +18,7 @@ The skills come from Anthropic's open-source
 
 ## Requirements
 
-- DeepSeek Harness `>= 0.4.0-alpha.1 < 0.5.0-0` (declared as `engines.dsh`).
+- DeepSeek Harness `>= 0.4.1-alpha.1 < 0.5.0-0` (declared as `engines.dsh`).
 - A preset that exposes skill discovery and loading (the default presets do).
 
 ## Install
